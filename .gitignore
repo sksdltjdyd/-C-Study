@@ -4451,6 +4451,7 @@ Chapter4-8_Iterator/.vs/Chapter4-8/FileContentIndex/6c47a4f2-e3be-4903-a1da-6f54
 Chapter4-8_Iterator/.vs/Chapter4-8/FileContentIndex/a5c634aa-8dff-4240-8e95-87cb4b8527a2.vsidx
 Chapter4-8_Iterator/.vs/Chapter4-8/v17/ipch/AutoPCH/55936b9c176b3b68/SOURCE.ipch
 Chapter4-8_Iterator/.vs/Chapter4-8/v17/ipch/AutoPCH/842267d16131b4e5/4-8_HOMEWORK.ipch
+<<<<<<< HEAD
 Chapter1-4_ConditionLoop/.vs/ConditionLoop/FileContentIndex/44a1c618-2f45-4635-b342-5b433a0d10b3.vsidx
 Chapter1-3_InputFucntionOperation/.vs/InputFucntionOperation/FileContentIndex/894d0adb-e7a6-49ea-9165-bcb2bd3afc77.vsidx
 Chapter2-8_Macro/.vs/Macro/CopilotIndices/17.14.995.13737/CodeChunks.db
@@ -4525,3 +4526,30 @@ Chapter2-4_Pointer1/.vs/Pointer1/FileContentIndex/ce454df3-d68f-4b8a-89cf-5ad876
 Chapter3-1_C++Outline/.vs/Chapter3-1/FileContentIndex/8e4e2226-d5e3-4243-a57b-f274099e17f8.vsidx
 Chapter3-1_C++Outline/.vs/Chapter3-1/FileContentIndex/a2bdd913-6536-467e-9fcd-b063b506bee7.vsidx
 Chapter3-1_C++Outline/.vs/Chapter3-1/v17/ipch/AutoPCH/aa1a61760168caa/MAIN.ipch
+=======
+Chapter3-6_Virtual1/.vs/Chapter3-6/CopilotIndices/17.14.995.13737/CodeChunks.db
+Chapter3-6_Virtual1/.vs/Chapter3-6/CopilotIndices/17.14.995.13737/SemanticSymbols.db
+Chapter3-6_Virtual1/.vs/Chapter3-6/FileContentIndex/6081ffdf-6110-465b-9cb4-82fe05a421f8.vsidx
+Chapter3-6_Virtual1/.vs/Chapter3-6/FileContentIndex/b104f995-79e4-4051-b03f-786818244a1e.vsidx
+Chapter3-6_Virtual1/.vs/Chapter3-6/FileContentIndex/b2d19c84-1e99-4f9d-8fbd-bbed715e3387.vsidx
+Chapter3-6_Virtual1/.vs/Chapter3-6/v17/ipch/AutoPCH/2a69d65233626b53/MAIN.ipch
+Chapter4-2_SeveralHeaderAndSource/.vs/Chapter4-2/CopilotIndices/17.14.995.13737/CodeChunks.db
+Chapter4-2_SeveralHeaderAndSource/.vs/Chapter4-2/CopilotIndices/17.14.995.13737/SemanticSymbols.db
+Chapter4-2_SeveralHeaderAndSource/.vs/Chapter4-2/FileContentIndex/2ff00bd9-f139-4a74-97aa-f34a82fac41e.vsidx
+Chapter4-2_SeveralHeaderAndSource/.vs/Chapter4-2/v17/ipch/AutoPCH/728319c65dd865da/MAIN.ipch
+Chapter4-2_SeveralHeaderAndSource/.vs/Chapter4-2/v17/ipch/AutoPCH/976ca3ac925c9eca/PERSON.ipch
+Chapter3-8_Enum/.vs/Chapter3-8/FileContentIndex/0653652c-c38a-436d-8f49-0e2cca975eb2.vsidx
+Chapter3-8_Enum/.vs/Chapter3-8/FileContentIndex/a508e56d-e34c-4b34-a1a1-d98b0957b65e.vsidx
+Chapter3-8_Enum/.vs/Chapter3-8/v17/ipch/AutoPCH/1d9794e6158231dd/MAIN.ipch
+Chapter4-3_LNKError/.vs/Chapter4-3/FileContentIndex/c0456581-deec-4ad4-8b83-121b28a6bca1.vsidx
+Chapter4-3_LNKError/.vs/Chapter4-3/FileContentIndex/d87e385c-f363-449f-bd93-fe894774cbd9.vsidx
+Chapter4-3_LNKError/.vs/Chapter4-3/v17/ipch/AutoPCH/449cad7626d36428/GAMEENGINE.ipch
+Chapter4-3_LNKError/.vs/Chapter4-3/v17/ipch/AutoPCH/49a4193535d80685/MAIN.ipch
+Chapter4-3_LNKError/.vs/Chapter4-3/v17/ipch/AutoPCH/89a397a299b9584d/TETRISHELPER.ipch
+Chapter4-4_PureFunction/.vs/Chapter4-4/FileContentIndex/888cf22d-126e-47e7-a2f1-ff23a557bd8a.vsidx
+Chapter4-4_PureFunction/.vs/Chapter4-4/FileContentIndex/bae6a576-0f83-42c4-a1af-1ef3b587d8a8.vsidx
+Chapter4-4_PureFunction/.vs/Chapter4-4/v17/ipch/AutoPCH/4e1121f68c632bcc/SOURCE.ipch
+Chapter4-5_Std_String/.vs/Chapter4-5/FileContentIndex/a9bf0fd4-dfa7-4b9d-bfc0-923da82e3249.vsidx
+Chapter4-5_Std_String/.vs/Chapter4-5/FileContentIndex/f4237a73-67d8-4726-85cd-802be0a12605.vsidx
+Chapter4-5_Std_String/.vs/Chapter4-5/v17/ipch/AutoPCH/8a467a10d656d4bb/SOURCE.ipch
+>>>>>>> fc3fdd98b9610d3c9026f3e969369809a9f8dd75
